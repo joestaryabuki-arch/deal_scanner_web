@@ -5,12 +5,14 @@
   "status": "ok",
   "stats": {
     "started_at": "2026-12-28T12:56:37+00:00",
-    "max_buy_price": 120.0,
-    "min_net_margin": 15.0,
+    "source_type": "all",
+    "sources_selected": 377,
     "sources_crawled": 0,
     "products_seen": 0,
     "unique_products": 3670,
     "eligible": 1758,
+    "eligible_ranked": 1758,
+    "market_candidates_selected": 160,
     "market_checked": 160,
     "ready": 0,
     "watchlist": 71,
@@ -20,12 +22,6 @@
       "buy price above cap": 1063,
       "excluded category": 444
     },
-    "errors": [],
-    "sources_selected": 377,
-    "source_type": "all",
-    "market_only_pool_days": 7,
-    "market_candidates_selected": 160,
-    "eligible_ranked": 1758,
     "top_ranked_brands": {
       "Tefal": 12,
       "SanDisk": 2,
@@ -74,11 +70,6 @@
       "The Ordinary": 1,
       "Microsoft": 1,
       "JBL": 1
-    },
-    "report_files": {
-      "html": "C:\\Users\\gabriel\\Documents\\deal_scanner\\reports\\2026-W53\\report-2026-12-28.html",
-      "csv": "C:\\Users\\gabriel\\Documents\\deal_scanner\\reports\\2026-W53\\shortlist-2026-12-28.csv",
-      "markdown": "C:\\Users\\gabriel\\Documents\\deal_scanner\\reports\\2026-W53\\summary-2026-12-28.md"
     }
   },
   "thresholds": {
@@ -128,13 +119,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:56:44+00:00",
       "evidence": {
@@ -142,12 +133,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [
-          "ebay:login_required (log into eBay in the Brave window for sold comps)"
-        ],
-        "vinted_query": "Tefal EY501A"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -183,13 +169,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:56:52+00:00",
       "evidence": {
@@ -197,10 +183,7 @@
         "vinted_new": 2,
         "vinted_exact_model": null,
         "vinted_likes": 14,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "SanDisk extreme microsd"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -236,13 +219,13 @@
       "target_price": 62.5,
       "realistic_exit": 56.25,
       "net_margin": 9.22,
+      "roi": 0.196,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.196,
       "max_buy_for_floor": 40.25,
       "checked_at": "2026-12-28T12:56:53+00:00",
       "evidence": {
@@ -252,7 +235,6 @@
         "vinted_likes": 44,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 60.0,
@@ -273,9 +255,7 @@
             "url": "https://www.vinted.be/items/9204122445-easy-fry-grill-xxl-ey8018-65l-2-in-1"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Tefal EY8018",
-        "vinted_examples_text": "Très bon état €60.0 (1 likes) | Très bon état €80.0 (0 likes) | Neuf sans étiquette €65.0 (43 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -311,13 +291,13 @@
       "target_price": 62.5,
       "realistic_exit": 56.25,
       "net_margin": -5.4,
+      "roi": -0.0876,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0876,
       "max_buy_for_floor": 40.25,
       "checked_at": "2026-12-28T12:56:54+00:00",
       "evidence": {
@@ -327,7 +307,6 @@
         "vinted_likes": 50,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 50.0,
@@ -360,9 +339,7 @@
             "url": "https://www.vinted.be/items/11275678864-philips-airfryer-xl-hd9270-62-liter-digitaal"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Philips HD9270",
-        "vinted_examples_text": "Neuf sans étiquette €50.0 (1 likes) | Très bon état €40.0 (0 likes) | Neuf avec étiquette €89.99 (13 likes) | Très bon état €33.95 (2 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -398,13 +375,13 @@
       "target_price": 42.5,
       "realistic_exit": 38.25,
       "net_margin": -2.22,
+      "roi": -0.0549,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0549,
       "max_buy_for_floor": 18.26,
       "checked_at": "2026-12-28T12:56:55+00:00",
       "evidence": {
@@ -414,7 +391,6 @@
         "vinted_likes": 0,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=8)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 130.0,
@@ -447,9 +423,7 @@
             "url": "https://www.vinted.be/items/11340995305-tefal-dual-easy-fry-flex-airfryer-heissluftfritteuse"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Tefal Easy Fry",
-        "vinted_examples_text": "Neuf avec étiquette €130.0 (1 likes) | Très bon état €50.0 (4 likes) | Très bon état €85.0 (1 likes) | Très bon état €50.0 (10 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -485,13 +459,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:56:56+00:00",
       "evidence": {
@@ -499,10 +473,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Epson ELPFT01"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -538,13 +509,13 @@
       "target_price": 42.5,
       "realistic_exit": 38.25,
       "net_margin": -8.8,
+      "roi": -0.187,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.187,
       "max_buy_for_floor": 18.26,
       "checked_at": "2026-12-28T12:56:57+00:00",
       "evidence": {
@@ -554,7 +525,6 @@
         "vinted_likes": 0,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=8)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 130.0,
@@ -587,9 +557,7 @@
             "url": "https://www.vinted.be/items/11340995305-tefal-dual-easy-fry-flex-airfryer-heissluftfritteuse"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Tefal Easy Fry",
-        "vinted_examples_text": "Neuf avec étiquette €130.0 (1 likes) | Très bon état €50.0 (4 likes) | Très bon état €85.0 (1 likes) | Très bon état €50.0 (10 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -625,13 +593,13 @@
       "target_price": 97.0,
       "realistic_exit": 87.3,
       "net_margin": -3.73,
+      "roi": -0.041,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.041,
       "max_buy_for_floor": 71.3,
       "checked_at": "2026-12-28T12:56:58+00:00",
       "evidence": {
@@ -641,7 +609,6 @@
         "vinted_likes": 74,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=8)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 95.0,
@@ -674,9 +641,7 @@
             "url": "https://www.vinted.be/items/9287337880-oral-b-io-5n-spazzolino-elettrico-smart-nuovo"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Oral-B iO 5N",
-        "vinted_examples_text": "Neuf sans étiquette €95.0 (8 likes) | Neuf sans étiquette €85.0 (13 likes) | Neuf sans étiquette €89.99 (6 likes) | Neuf sans étiquette €100.0 (7 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -712,13 +677,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:56:59+00:00",
       "evidence": {
@@ -726,10 +691,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Instant Pot Duo Crisp"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -765,13 +727,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:00+00:00",
       "evidence": {
@@ -779,10 +741,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Tefal Easy Fry"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -818,13 +777,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:01+00:00",
       "evidence": {
@@ -832,10 +791,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Philips SPL6408BT"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -871,13 +827,13 @@
       "target_price": 133.5,
       "realistic_exit": 120.15,
       "net_margin": 11.96,
+      "roi": 0.1105,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.1105,
       "max_buy_for_floor": 104.15,
       "checked_at": "2026-12-28T12:57:02+00:00",
       "evidence": {
@@ -887,7 +843,6 @@
         "vinted_likes": 16,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 330.0,
@@ -908,9 +863,7 @@
             "url": "https://www.vinted.be/items/11100093556-machine-a-cafe-jura-ono-coffee-black-quasi-neuve-utilisee-une-seule-fois"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Jura ONO",
-        "vinted_examples_text": "Très bon état €330.0 (10 likes) | Très bon état €128.0 (0 likes) | Très bon état €139.0 (6 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -946,13 +899,13 @@
       "target_price": 27.5,
       "realistic_exit": 24.75,
       "net_margin": -29.67,
+      "roi": -0.5452,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.5452,
       "max_buy_for_floor": 4.76,
       "checked_at": "2026-12-28T12:57:03+00:00",
       "evidence": {
@@ -962,7 +915,6 @@
         "vinted_likes": 0,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 30.0,
@@ -983,9 +935,7 @@
             "url": "https://www.vinted.be/items/11269056960-tefal-easy-fry-xxl-original-verpackt"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Tefal Easy Fry",
-        "vinted_examples_text": "Neuf sans étiquette €30.0 (14 likes) | Très bon état €25.0 (0 likes) | Neuf avec étiquette €49.0 (2 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -1021,13 +971,13 @@
       "target_price": 69.0,
       "realistic_exit": 62.1,
       "net_margin": -16.69,
+      "roi": -0.2118,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.2118,
       "max_buy_for_floor": 46.1,
       "checked_at": "2026-12-28T12:57:04+00:00",
       "evidence": {
@@ -1037,7 +987,6 @@
         "vinted_likes": 142,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=12)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 30.0,
@@ -1070,9 +1019,7 @@
             "url": "https://www.vinted.be/items/8790887675-bosch-home-and-garden-cacciavite-a-batteria-easydrill-1200-verde-101-x-261-x-295-cm-940-grammi"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Bosch EasyDrill 1200",
-        "vinted_examples_text": "Très bon état €30.0 (9 likes) | Très bon état €30.0 (9 likes) | Très bon état €50.0 (27 likes) | Neuf avec étiquette €50.0 (25 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -1108,13 +1055,13 @@
       "target_price": 50.0,
       "realistic_exit": 45.0,
       "net_margin": -25.0,
+      "roi": -0.3571,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3571,
       "max_buy_for_floor": 29.0,
       "checked_at": "2026-12-28T12:57:05+00:00",
       "evidence": {
@@ -1124,7 +1071,6 @@
         "vinted_likes": 570,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=22)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 49.0,
@@ -1157,9 +1103,7 @@
             "url": "https://www.vinted.be/items/11329081171-auriculares-sony-wh-ch720n-nuevos"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Sony CH720N",
-        "vinted_examples_text": "Neuf sans étiquette €49.0 (7 likes) | Très bon état €43.0 (2 likes) | Très bon état €30.0 (21 likes) | Très bon état €40.0 (2 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -1200,13 +1144,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:06+00:00",
       "evidence": {
@@ -1214,10 +1158,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 1,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Breville VDF131X"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -1253,13 +1194,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:07+00:00",
       "evidence": {
@@ -1267,10 +1208,7 @@
         "vinted_new": 1,
         "vinted_exact_model": 1,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Tefal EY942H"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -1306,13 +1244,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:24+00:00",
       "evidence": {
@@ -1320,10 +1258,7 @@
         "vinted_new": 1,
         "vinted_exact_model": 2,
         "vinted_likes": 7,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Tefal GC7148"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -1359,13 +1294,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:26+00:00",
       "evidence": {
@@ -1373,10 +1308,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Tefal EY5058"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -1412,13 +1344,13 @@
       "target_price": 30.0,
       "realistic_exit": 27.0,
       "net_margin": -9.14,
+      "roi": -0.2529,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.2529,
       "max_buy_for_floor": 7.01,
       "checked_at": "2026-12-28T12:57:27+00:00",
       "evidence": {
@@ -1428,7 +1360,6 @@
         "vinted_likes": 11,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=5)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 30.0,
@@ -1461,9 +1392,7 @@
             "url": "https://www.vinted.be/items/7039888730-tefal-heissluftfriteuse-airfryer-ey401d"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Tefal EY401D",
-        "vinted_examples_text": "Très bon état €30.0 (1 likes) | Très bon état €15.0 (7 likes) | Très bon état €45.0 (0 likes) | Très bon état €69.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -1499,13 +1428,13 @@
       "target_price": 65.0,
       "realistic_exit": 58.5,
       "net_margin": -21.49,
+      "roi": -0.2687,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.2687,
       "max_buy_for_floor": 42.5,
       "checked_at": "2026-12-28T12:57:28+00:00",
       "evidence": {
@@ -1515,7 +1444,6 @@
         "vinted_likes": 24,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=4)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 27.0,
@@ -1548,9 +1476,7 @@
             "url": "https://www.vinted.be/items/11267981773-canon-cl-586xl-cartuccia-colore-originale-pixma-ts7650i-ts7750i"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Canon TS7650i",
-        "vinted_examples_text": "Très bon état €27.0 (0 likes) | Très bon état €35.0 (10 likes) | Neuf avec étiquette €90.0 (2 likes) | Très bon état €70.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -1586,13 +1512,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:29+00:00",
       "evidence": {
@@ -1600,10 +1526,7 @@
         "vinted_new": 1,
         "vinted_exact_model": 1,
         "vinted_likes": 16,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN TwinCook"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -1639,13 +1562,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:32+00:00",
       "evidence": {
@@ -1653,10 +1576,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Tefal Optigrill intelligente"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -1692,13 +1612,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:33+00:00",
       "evidence": {
@@ -1706,10 +1626,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Tefal EY801D"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -1745,13 +1662,13 @@
       "target_price": 120.0,
       "realistic_exit": 108.0,
       "net_margin": 0.8,
+      "roi": 0.0075,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.0075,
       "max_buy_for_floor": 92.0,
       "checked_at": "2026-12-28T12:57:34+00:00",
       "evidence": {
@@ -1761,7 +1678,6 @@
         "vinted_likes": 14,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=5)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 120.0,
@@ -1794,9 +1710,7 @@
             "url": "https://www.vinted.be/items/8823796764-alimentation-msi-mpg-a1000gs-pcie5-1000watts"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "MSI A1000GS",
-        "vinted_examples_text": "Neuf sans étiquette €120.0 (6 likes) | Neuf avec étiquette €130.0 (6 likes) | Neuf avec étiquette €125.0 (1 likes) | Neuf sans étiquette €100.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -1832,13 +1746,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:35+00:00",
       "evidence": {
@@ -1846,10 +1760,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "KitchenAid 5KMT221ESX"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -1885,13 +1796,13 @@
       "target_price": 43.5,
       "realistic_exit": 39.15,
       "net_margin": 0.16,
+      "roi": 0.0041,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.0041,
       "max_buy_for_floor": 19.16,
       "checked_at": "2026-12-28T12:57:36+00:00",
       "evidence": {
@@ -1901,7 +1812,6 @@
         "vinted_likes": 74,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=11)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 25.0,
@@ -1934,9 +1844,7 @@
             "url": "https://www.vinted.be/items/10855066199-razer-kraken-v3-x"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Razer Kraken V3",
-        "vinted_examples_text": "Très bon état €25.0 (6 likes) | Neuf sans étiquette €27.0 (8 likes) | Neuf avec étiquette €43.0 (5 likes) | Neuf sans étiquette €45.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -1972,13 +1880,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:40+00:00",
       "evidence": {
@@ -1986,10 +1894,7 @@
         "vinted_new": 1,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Philips Avance QuickClean"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -2025,13 +1930,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:51+00:00",
       "evidence": {
@@ -2039,10 +1944,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 1,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Razer RZ03"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -2078,13 +1980,13 @@
       "target_price": 102.5,
       "realistic_exit": 92.25,
       "net_margin": -17.75,
+      "roi": -0.1614,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1614,
       "max_buy_for_floor": 76.25,
       "checked_at": "2026-12-28T12:57:52+00:00",
       "evidence": {
@@ -2094,7 +1996,6 @@
         "vinted_likes": 144,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=7)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 90.0,
@@ -2127,9 +2028,7 @@
             "url": "https://www.vinted.be/items/11313716736-oral-b-io-series-6n-black-lava"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Oral-B iO 6N",
-        "vinted_examples_text": "Neuf avec étiquette €90.0 (63 likes) | Neuf avec étiquette €100.0 (18 likes) | Neuf avec étiquette €110.0 (7 likes) | Neuf avec étiquette €120.0 (27 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -2165,13 +2064,13 @@
       "target_price": 62.5,
       "realistic_exit": 56.25,
       "net_margin": -54.65,
+      "roi": -0.4928,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.4928,
       "max_buy_for_floor": 40.25,
       "checked_at": "2026-12-28T12:57:53+00:00",
       "evidence": {
@@ -2181,7 +2080,6 @@
         "vinted_likes": 0,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=7)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 69.99,
@@ -2214,9 +2112,7 @@
             "url": "https://www.vinted.be/items/9645458663-rasoir-electrique-philips-shaver-series-5000-avec-station-de-nettoyage-technologie-skiniq"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Philips shaver 5000 skiniq",
-        "vinted_examples_text": "Neuf avec étiquette €69.99 (3 likes) | Neuf avec étiquette €55.0 (1 likes) | Neuf avec étiquette €80.0 (3 likes) | Neuf avec étiquette €80.0 (2 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -2252,13 +2148,13 @@
       "target_price": 93.5,
       "realistic_exit": 84.15,
       "net_margin": -15.85,
+      "roi": -0.1585,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1585,
       "max_buy_for_floor": 68.15,
       "checked_at": "2026-12-28T12:57:54+00:00",
       "evidence": {
@@ -2268,7 +2164,6 @@
         "vinted_likes": 82,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=4)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 90.0,
@@ -2301,9 +2196,7 @@
             "url": "https://www.vinted.be/items/7072988877-maquina-de-pasta-philips-hr2345"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Philips HR2345",
-        "vinted_examples_text": "Très bon état €90.0 (6 likes) | Neuf sans étiquette €85.0 (35 likes) | Très bon état €85.0 (4 likes) | Très bon état €70.0 (6 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -2339,13 +2232,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:55+00:00",
       "evidence": {
@@ -2353,10 +2246,7 @@
         "vinted_new": 1,
         "vinted_exact_model": 1,
         "vinted_likes": 4,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Nespresso De'Longhi Pixie"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -2392,13 +2282,13 @@
       "target_price": 39.99,
       "realistic_exit": 35.99,
       "net_margin": -30.7,
+      "roi": -0.4603,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.4603,
       "max_buy_for_floor": 16.0,
       "checked_at": "2026-12-28T12:57:56+00:00",
       "evidence": {
@@ -2408,7 +2298,6 @@
         "vinted_likes": 43,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=6)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 65.0,
@@ -2441,9 +2330,7 @@
             "url": "https://www.vinted.be/items/10845654896-teclado-razer-huntsman-mini-mercury-blanco-60-switches-opticos-purple"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Razer Huntsman",
-        "vinted_examples_text": "Très bon état €65.0 (0 likes) | Très bon état €30.0 (12 likes) | Neuf avec étiquette €40.0 (6 likes) | Très bon état €39.99 (9 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -2479,13 +2366,13 @@
       "target_price": 77.5,
       "realistic_exit": 69.75,
       "net_margin": -23.14,
+      "roi": -0.2491,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.2491,
       "max_buy_for_floor": 53.75,
       "checked_at": "2026-12-28T12:57:57+00:00",
       "evidence": {
@@ -2495,7 +2382,6 @@
         "vinted_likes": 184,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=12)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 80.0,
@@ -2528,9 +2414,7 @@
             "url": "https://www.vinted.be/items/11193970388-razer-viper-v3-pro-wireless-wifi"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Razer Viper V3",
-        "vinted_examples_text": "Très bon état €80.0 (2 likes) | Neuf avec étiquette €89.0 (0 likes) | Très bon état €65.0 (24 likes) | Très bon état €55.0 (13 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -2566,13 +2450,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:57:58+00:00",
       "evidence": {
@@ -2580,10 +2464,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "ASUS VU279CFE"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -2619,13 +2500,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:12+00:00",
       "evidence": {
@@ -2633,10 +2514,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Philips SPL6308S"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -2672,13 +2550,13 @@
       "target_price": 67.5,
       "realistic_exit": 60.75,
       "net_margin": 9.22,
+      "roi": 0.1789,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.1789,
       "max_buy_for_floor": 44.75,
       "checked_at": "2026-12-28T12:58:13+00:00",
       "evidence": {
@@ -2688,7 +2566,6 @@
         "vinted_likes": 27,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 40.0,
@@ -2721,9 +2598,7 @@
             "url": "https://www.vinted.be/items/11233240668-nespresso-delonghi-essenza-mini-en85b-coffee-machine-black-original-box"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Nespresso EN85",
-        "vinted_examples_text": "Très bon état €40.0 (1 likes) | Très bon état €40.0 (5 likes) | Très bon état €65.0 (4 likes) | Très bon état €50.0 (2 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -2759,13 +2634,13 @@
       "target_price": 120.0,
       "realistic_exit": 108.0,
       "net_margin": -12.0,
+      "roi": -0.1,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1,
       "max_buy_for_floor": 92.0,
       "checked_at": "2026-12-28T12:58:14+00:00",
       "evidence": {
@@ -2775,7 +2650,6 @@
         "vinted_likes": 40,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=10)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 99.0,
@@ -2808,9 +2682,7 @@
             "url": "https://www.vinted.be/items/11305734034-irobot-roomba-115-combo"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "iRobot Roomba Combo 115",
-        "vinted_examples_text": "Neuf avec étiquette €99.0 (17 likes) | Neuf avec étiquette €189.0 (4 likes) | Neuf avec étiquette €120.0 (3 likes) | Neuf sans étiquette €150.0 (3 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -2846,13 +2718,13 @@
       "target_price": 16.62,
       "realistic_exit": 14.96,
       "net_margin": -18.73,
+      "roi": -0.556,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.556,
       "max_buy_for_floor": -5.03,
       "checked_at": "2026-12-28T12:58:17+00:00",
       "evidence": {
@@ -2862,7 +2734,6 @@
         "vinted_likes": 626,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=35)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 10.0,
@@ -2895,9 +2766,7 @@
             "url": "https://www.vinted.be/items/11341307985-shampoo-loreal-professionnel-absolut-repair-100-ml"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "L'Oréal Professionnel Expert Repair",
-        "vinted_examples_text": "Neuf avec étiquette €10.0 (26 likes) | Neuf avec étiquette €45.0 (52 likes) | Neuf avec étiquette €5.0 (0 likes) | Neuf avec étiquette €30.0 (16 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -2933,13 +2802,13 @@
       "target_price": 18.5,
       "realistic_exit": 16.65,
       "net_margin": -24.34,
+      "roi": -0.5938,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.5938,
       "max_buy_for_floor": -3.34,
       "checked_at": "2026-12-28T12:58:18+00:00",
       "evidence": {
@@ -2949,7 +2818,6 @@
         "vinted_likes": 2,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 12.0,
@@ -2970,9 +2838,7 @@
             "url": "https://www.vinted.be/items/10998173364-mi-ionic-hair-dryer"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Xiaomi hairdryer",
-        "vinted_examples_text": "Très bon état €12.0 (2 likes) | Neuf sans étiquette €25.0 (0 likes) | Très bon état €35.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -3008,13 +2874,13 @@
       "target_price": 82.0,
       "realistic_exit": 73.8,
       "net_margin": -37.15,
+      "roi": -0.3348,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3348,
       "max_buy_for_floor": 57.8,
       "checked_at": "2026-12-28T12:58:19+00:00",
       "evidence": {
@@ -3024,7 +2890,6 @@
         "vinted_likes": 67,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=4)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 79.0,
@@ -3057,9 +2922,7 @@
             "url": "https://www.vinted.be/items/11330791593-ecouteur-bose-original-quietcomfort-earbuds-2eme-generation-neuf-avec-reduction-de-bruit"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Bose QuietComfort",
-        "vinted_examples_text": "Neuf avec étiquette €79.0 (5 likes) | Très bon état €40.0 (11 likes) | Très bon état €90.0 (0 likes) | Neuf sans étiquette €45.0 (6 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -3095,13 +2958,13 @@
       "target_price": 41.25,
       "realistic_exit": 37.12,
       "net_margin": -6.47,
+      "roi": -0.1484,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1484,
       "max_buy_for_floor": 17.13,
       "checked_at": "2026-12-28T12:58:23+00:00",
       "evidence": {
@@ -3111,7 +2974,6 @@
         "vinted_likes": 48,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=7)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 50.0,
@@ -3144,9 +3006,7 @@
             "url": "https://www.vinted.be/items/11097800448-mouse-gaming-wireless-razer-basilisk-v3-x-hyperspeed-bluetooth-24ghz-nero"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Razer Basilisk V3",
-        "vinted_examples_text": "Neuf sans étiquette €50.0 (0 likes) | Très bon état €30.0 (13 likes) | Neuf sans étiquette €30.0 (12 likes) | Neuf sans étiquette €60.0 (4 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -3182,13 +3042,13 @@
       "target_price": 81.25,
       "realistic_exit": 73.12,
       "net_margin": -22.88,
+      "roi": -0.2383,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.2383,
       "max_buy_for_floor": 57.12,
       "checked_at": "2026-12-28T12:58:24+00:00",
       "evidence": {
@@ -3198,7 +3058,6 @@
         "vinted_likes": 100,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=5)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 90.0,
@@ -3231,9 +3090,7 @@
             "url": "https://www.vinted.be/items/9976186021-oral-b-io-series-3-duo-completo"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Oral-B iO 3",
-        "vinted_examples_text": "Neuf avec étiquette €90.0 (0 likes) | Neuf avec étiquette €50.0 (30 likes) | Très bon état €30.0 (19 likes) | Neuf sans étiquette €55.0 (6 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -3269,13 +3126,13 @@
       "target_price": 80.0,
       "realistic_exit": 72.0,
       "net_margin": -24.0,
+      "roi": -0.25,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.25,
       "max_buy_for_floor": 56.0,
       "checked_at": "2026-12-28T12:58:25+00:00",
       "evidence": {
@@ -3285,7 +3142,6 @@
         "vinted_likes": 257,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=10)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 90.1,
@@ -3318,9 +3174,7 @@
             "url": "https://www.vinted.be/items/11286818927-oral-b-io5"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Oral-B iO 5",
-        "vinted_examples_text": "Neuf avec étiquette €90.1 (48 likes) | Neuf avec étiquette €80.0 (79 likes) | Neuf sans étiquette €50.0 (5 likes) | Neuf sans étiquette €79.0 (22 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -3356,13 +3210,13 @@
       "target_price": 90.0,
       "realistic_exit": 81.0,
       "net_margin": -19.95,
+      "roi": -0.1976,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1976,
       "max_buy_for_floor": 65.0,
       "checked_at": "2026-12-28T12:58:26+00:00",
       "evidence": {
@@ -3372,7 +3226,6 @@
         "vinted_likes": 706,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=22)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 63.0,
@@ -3405,9 +3258,7 @@
             "url": "https://www.vinted.be/items/11307914907-cassa-bose-soundlink-flex-2-gen"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Bose SoundLink Flex",
-        "vinted_examples_text": "Très bon état €63.0 (10 likes) | Neuf avec étiquette €85.0 (13 likes) | Neuf sans étiquette €85.0 (7 likes) | Très bon état €69.99 (68 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -3443,13 +3294,13 @@
       "target_price": 20.99,
       "realistic_exit": 18.9,
       "net_margin": -6.98,
+      "roi": -0.2697,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.2697,
       "max_buy_for_floor": -1.09,
       "checked_at": "2026-12-28T12:58:29+00:00",
       "evidence": {
@@ -3459,7 +3310,6 @@
         "vinted_likes": 116,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=12)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 24.0,
@@ -3492,9 +3342,7 @@
             "url": "https://www.vinted.be/items/9830322159-edition-collector-code-vein"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Bandai Namco Code Vein",
-        "vinted_examples_text": "Très bon état €24.0 (14 likes) | Très bon état €10.0 (2 likes) | Neuf avec étiquette €4.0 (1 likes) | Neuf avec étiquette €30.0 (5 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -3530,13 +3378,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:33+00:00",
       "evidence": {
@@ -3544,10 +3392,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "KENWOOD KAB70"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -3583,13 +3428,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:34+00:00",
       "evidence": {
@@ -3597,10 +3442,7 @@
         "vinted_new": 2,
         "vinted_exact_model": 2,
         "vinted_likes": 5,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN HC7590"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -3636,13 +3478,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:35+00:00",
       "evidence": {
@@ -3650,10 +3492,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Instant Pot Vortex"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -3689,13 +3528,13 @@
       "target_price": 85.0,
       "realistic_exit": 76.5,
       "net_margin": -1.49,
+      "roi": -0.0191,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0191,
       "max_buy_for_floor": 60.5,
       "checked_at": "2026-12-28T12:58:36+00:00",
       "evidence": {
@@ -3705,7 +3544,6 @@
         "vinted_likes": 482,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=25)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 85.0,
@@ -3738,9 +3576,7 @@
             "url": "https://www.vinted.be/items/11328822073-lego-11380-bicicletta-da-corsa"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 11380",
-        "vinted_examples_text": "Très bon état €85.0 (6 likes) | Neuf avec étiquette €79.0 (43 likes) | Neuf avec étiquette €84.99 (40 likes) | Neuf avec étiquette €80.0 (31 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -3776,13 +3612,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:37+00:00",
       "evidence": {
@@ -3790,10 +3626,7 @@
         "vinted_new": 1,
         "vinted_exact_model": 1,
         "vinted_likes": 92,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "TP-Link C460"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -3829,13 +3662,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:38+00:00",
       "evidence": {
@@ -3843,10 +3676,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 1,
         "vinted_likes": 11,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "KitchenAid 5KMT221EER"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -3882,13 +3712,13 @@
       "target_price": 66.9,
       "realistic_exit": 60.21,
       "net_margin": 2.5,
+      "roi": 0.0433,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.0433,
       "max_buy_for_floor": 44.21,
       "checked_at": "2026-12-28T12:58:39+00:00",
       "evidence": {
@@ -3898,7 +3728,6 @@
         "vinted_likes": 469,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=26)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 40.0,
@@ -3931,9 +3760,7 @@
             "url": "https://www.vinted.be/items/11214878319-lego-city-set-60423"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 60423",
-        "vinted_examples_text": "Bon état €40.0 (56 likes) | Neuf avec étiquette €65.0 (34 likes) | Neuf avec étiquette €60.0 (8 likes) | Très bon état €65.0 (13 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -3969,13 +3796,13 @@
       "target_price": 44.75,
       "realistic_exit": 40.27,
       "net_margin": -26.75,
+      "roi": -0.3991,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3991,
       "max_buy_for_floor": 20.28,
       "checked_at": "2026-12-28T12:58:40+00:00",
       "evidence": {
@@ -3985,7 +3812,6 @@
         "vinted_likes": 1,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=11)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 80.0,
@@ -4018,9 +3844,7 @@
             "url": "https://www.vinted.be/items/10829983018-braun-multifry-3-airfryer-nieuw-in-doos-nu-75"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "BRAUN MultiFry",
-        "vinted_examples_text": "Neuf avec étiquette €80.0 (1 likes) | Neuf avec étiquette €90.0 (0 likes) | Neuf sans étiquette €35.0 (13 likes) | Neuf avec étiquette €40.0 (16 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -4056,13 +3880,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:48+00:00",
       "evidence": {
@@ -4070,10 +3894,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN SJ7000"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -4109,13 +3930,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:50+00:00",
       "evidence": {
@@ -4123,10 +3944,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Instant Pot Vortex"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -4162,13 +3980,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:50+00:00",
       "evidence": {
@@ -4176,10 +3994,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "KitchenAid 5KMT2115EWH"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -4215,13 +4030,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:51+00:00",
       "evidence": {
@@ -4229,10 +4044,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 2,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Bosch accuklopboormachine"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -4268,13 +4080,13 @@
       "target_price": 18.75,
       "realistic_exit": 16.88,
       "net_margin": -20.11,
+      "roi": -0.5437,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.5437,
       "max_buy_for_floor": -3.11,
       "checked_at": "2026-12-28T12:58:54+00:00",
       "evidence": {
@@ -4284,7 +4096,6 @@
         "vinted_likes": 3,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=4)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 15.0,
@@ -4311,9 +4122,7 @@
             "url": "https://www.vinted.be/items/10301790584-battlefield-6-standard-edition-ps5-videogioco-playstation-5-edizione-tedesca-sparatutto-in-prima-p"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "PlayStation Battlefield Standard",
-        "vinted_examples_text": "Très bon état €15.0 (0 likes) | Neuf avec étiquette €30.0 (3 likes) | Neuf sans étiquette €20.0 (0 likes) | Très bon état €46.99 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -4349,13 +4158,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:58:55+00:00",
       "evidence": {
@@ -4363,10 +4172,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "KitchenAid 5KMT2115EWH"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -4402,13 +4208,13 @@
       "target_price": 57.0,
       "realistic_exit": 51.3,
       "net_margin": 11.31,
+      "roi": 0.2828,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.2828,
       "max_buy_for_floor": 35.3,
       "checked_at": "2026-12-28T12:58:56+00:00",
       "evidence": {
@@ -4418,7 +4224,6 @@
         "vinted_likes": 9,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=4)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 70.0,
@@ -4451,9 +4256,7 @@
             "url": "https://www.vinted.be/items/9478837500-souri-gamine-sans-fils-logitech-g309-noir"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Logitech G G309",
-        "vinted_examples_text": "Neuf avec étiquette €70.0 (2 likes) | Neuf avec étiquette €59.0 (0 likes) | Neuf avec étiquette €39.0 (0 likes) | Très bon état €30.0 (4 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -4489,13 +4292,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:59:12+00:00",
       "evidence": {
@@ -4503,10 +4306,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Oral-B Kids Leeuwenkoning"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -4542,13 +4342,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:59:17+00:00",
       "evidence": {
@@ -4556,10 +4356,7 @@
         "vinted_new": 1,
         "vinted_exact_model": 1,
         "vinted_likes": 5,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Dell OSS21"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -4595,13 +4392,13 @@
       "target_price": 54.0,
       "realistic_exit": 48.6,
       "net_margin": -7.39,
+      "roi": -0.132,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.132,
       "max_buy_for_floor": 32.6,
       "checked_at": "2026-12-28T12:59:18+00:00",
       "evidence": {
@@ -4611,7 +4408,6 @@
         "vinted_likes": 24,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 65.0,
@@ -4638,9 +4434,7 @@
             "url": "https://www.vinted.be/items/5869769171-brosse-a-dent-oral-b-io-3n-rose"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Oral-B iO 3N",
-        "vinted_examples_text": "Très bon état €65.0 (0 likes) | Neuf avec étiquette €58.0 (3 likes) | Neuf sans étiquette €58.0 (6 likes) | Neuf avec étiquette €50.0 (15 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -4676,13 +4470,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:59:19+00:00",
       "evidence": {
@@ -4690,10 +4484,7 @@
         "vinted_new": 1,
         "vinted_exact_model": null,
         "vinted_likes": 16,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "SanDisk SSD Optimus"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -4729,13 +4520,13 @@
       "target_price": 42.5,
       "realistic_exit": 38.25,
       "net_margin": -18.66,
+      "roi": -0.3279,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3279,
       "max_buy_for_floor": 18.26,
       "checked_at": "2026-12-28T12:59:20+00:00",
       "evidence": {
@@ -4745,7 +4536,6 @@
         "vinted_likes": 1,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 39.99,
@@ -4766,9 +4556,7 @@
             "url": "https://www.vinted.be/items/10094582533-vintage-philips-glass-jar-blender-food-processor-cream-beige"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Philips Daily Food",
-        "vinted_examples_text": "Neuf avec étiquette €39.99 (1 likes) | Bon état €45.0 (1 likes) | Très bon état €50.0 (1 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -4804,13 +4592,13 @@
       "target_price": 64.5,
       "realistic_exit": 58.05,
       "net_margin": -2.94,
+      "roi": -0.0482,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0482,
       "max_buy_for_floor": 42.05,
       "checked_at": "2026-12-28T12:59:21+00:00",
       "evidence": {
@@ -4820,7 +4608,6 @@
         "vinted_likes": 389,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=34)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 60.0,
@@ -4853,9 +4640,7 @@
             "url": "https://www.vinted.be/items/11049463305-lego-43022-lewis-hamilton-ferrari-hp-casco-montato-manca-il-separatore"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 43022",
-        "vinted_examples_text": "Neuf sans étiquette €60.0 (2 likes) | Très bon état €55.0 (5 likes) | Très bon état €54.95 (25 likes) | Neuf avec étiquette €60.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -4891,13 +4676,13 @@
       "target_price": 73.43,
       "realistic_exit": 66.08,
       "net_margin": 0.92,
+      "roi": 0.0141,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.0141,
       "max_buy_for_floor": 50.08,
       "checked_at": "2026-12-28T12:59:22+00:00",
       "evidence": {
@@ -4907,7 +4692,6 @@
         "vinted_likes": 175,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=21)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 74.9,
@@ -4940,9 +4724,7 @@
             "url": "https://www.vinted.be/items/11305886507-razer-wolverine-v3-tournament-edition"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Razer Wolverine V3",
-        "vinted_examples_text": "Neuf avec étiquette €74.9 (8 likes) | Neuf avec étiquette €69.0 (6 likes) | Très bon état €50.0 (8 likes) | Neuf avec étiquette €69.0 (8 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -4978,13 +4760,13 @@
       "target_price": 25.0,
       "realistic_exit": 22.5,
       "net_margin": -68.49,
+      "roi": -0.7527,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.7527,
       "max_buy_for_floor": 2.51,
       "checked_at": "2026-12-28T12:59:23+00:00",
       "evidence": {
@@ -4994,7 +4776,6 @@
         "vinted_likes": 14,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 30.0,
@@ -5027,9 +4808,7 @@
             "url": "https://www.vinted.be/items/9249121679-fitness-tracker"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Fitbit fitness tracker",
-        "vinted_examples_text": "Neuf avec étiquette €30.0 (2 likes) | Très bon état €25.0 (2 likes) | Très bon état €29.0 (3 likes) | Neuf avec étiquette €65.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -5065,13 +4844,13 @@
       "target_price": 7.5,
       "realistic_exit": 6.75,
       "net_margin": -7.04,
+      "roi": -0.5105,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.5105,
       "max_buy_for_floor": -13.24,
       "checked_at": "2026-12-28T12:59:24+00:00",
       "evidence": {
@@ -5081,7 +4860,6 @@
         "vinted_likes": 202,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=38)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 5.0,
@@ -5114,9 +4892,7 @@
             "url": "https://www.vinted.be/items/11302121034-loreal-paris-telescopic-extensionist-mascara"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "L'Oréal Paris Telescopic mascara",
-        "vinted_examples_text": "Neuf avec étiquette €5.0 (6 likes) | Neuf avec étiquette €7.5 (12 likes) | Neuf avec étiquette €8.5 (12 likes) | Neuf avec étiquette €8.5 (21 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -5152,13 +4928,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:59:29+00:00",
       "evidence": {
@@ -5166,10 +4942,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Instant Pot Vortex ClearCook"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -5205,13 +4978,13 @@
       "target_price": 34.5,
       "realistic_exit": 31.05,
       "net_margin": -15.75,
+      "roi": -0.3365,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3365,
       "max_buy_for_floor": 11.06,
       "checked_at": "2026-12-28T12:59:30+00:00",
       "evidence": {
@@ -5221,7 +4994,6 @@
         "vinted_likes": 47,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=5)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 21.0,
@@ -5254,9 +5026,7 @@
             "url": "https://www.vinted.be/items/9127180575-seche-cheveux-ionic-xiaomi-h500"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Xiaomi H500",
-        "vinted_examples_text": "Neuf sans étiquette €21.0 (1 likes) | Neuf avec étiquette €60.0 (2 likes) | Neuf avec étiquette €10.0 (8 likes) | Neuf avec étiquette €55.0 (6 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -5292,13 +5062,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:59:35+00:00",
       "evidence": {
@@ -5306,10 +5076,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN SI5277GR"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -5345,13 +5112,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:59:38+00:00",
       "evidence": {
@@ -5359,10 +5126,7 @@
         "vinted_new": 1,
         "vinted_exact_model": null,
         "vinted_likes": 1,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "medicube Hyaluronzuur Hydraterende"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -5398,13 +5162,13 @@
       "target_price": 120.0,
       "realistic_exit": 108.0,
       "net_margin": -8.0,
+      "roi": -0.069,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.069,
       "max_buy_for_floor": 92.0,
       "checked_at": "2026-12-28T12:59:38+00:00",
       "evidence": {
@@ -5414,7 +5178,6 @@
         "vinted_likes": 25,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 90.0,
@@ -5435,9 +5198,7 @@
             "url": "https://www.vinted.be/items/10654716507-kingston-xs2000-1tb-portable-external-ssd"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Kingston XS2000",
-        "vinted_examples_text": "Neuf sans étiquette €90.0 (1 likes) | Neuf avec étiquette €378.0 (4 likes) | Neuf avec étiquette €150.0 (20 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -5473,13 +5234,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:59:39+00:00",
       "evidence": {
@@ -5487,10 +5248,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN CG5010"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -5526,13 +5284,13 @@
       "target_price": 82.5,
       "realistic_exit": 74.25,
       "net_margin": 2.07,
+      "roi": 0.0287,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.0287,
       "max_buy_for_floor": 58.25,
       "checked_at": "2026-12-28T12:59:42+00:00",
       "evidence": {
@@ -5542,7 +5300,6 @@
         "vinted_likes": 83,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=11)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 90.0,
@@ -5575,9 +5332,7 @@
             "url": "https://www.vinted.be/items/11235968877-tondeuse-de-finition-fx3"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "BaByliss FX3 tondeuse",
-        "vinted_examples_text": "Neuf avec étiquette €90.0 (11 likes) | Neuf avec étiquette €100.0 (0 likes) | Neuf avec étiquette €100.0 (0 likes) | Neuf avec étiquette €105.0 (10 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -5613,13 +5368,13 @@
       "target_price": 90.0,
       "realistic_exit": 81.0,
       "net_margin": -29.0,
+      "roi": -0.2636,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.2636,
       "max_buy_for_floor": 65.0,
       "checked_at": "2026-12-28T12:59:44+00:00",
       "evidence": {
@@ -5629,7 +5384,6 @@
         "vinted_likes": 181,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=8)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 95.0,
@@ -5662,9 +5416,7 @@
             "url": "https://www.vinted.be/items/10940606908-casque-sony-ult-wear"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Sony ULT WEAR",
-        "vinted_examples_text": "Neuf avec étiquette €95.0 (44 likes) | Neuf sans étiquette €95.0 (4 likes) | Très bon état €80.0 (10 likes) | Neuf avec étiquette €90.0 (14 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -5705,13 +5457,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T12:59:50+00:00",
       "evidence": {
@@ -5719,10 +5471,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Remington F4 Style"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -5758,13 +5507,13 @@
       "target_price": 79.97,
       "realistic_exit": 71.98,
       "net_margin": 8.49,
+      "roi": 0.1337,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.1337,
       "max_buy_for_floor": 55.98,
       "checked_at": "2026-12-28T12:59:51+00:00",
       "evidence": {
@@ -5774,7 +5523,6 @@
         "vinted_likes": 170,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=13)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 65.0,
@@ -5807,9 +5555,7 @@
             "url": "https://www.vinted.be/items/11313654536-lego-31387"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 31387",
-        "vinted_examples_text": "Neuf avec étiquette €65.0 (10 likes) | Neuf sans étiquette €75.0 (7 likes) | Neuf avec étiquette €84.0 (36 likes) | Neuf avec étiquette €90.0 (3 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -5845,13 +5591,13 @@
       "target_price": 50.0,
       "realistic_exit": 45.0,
       "net_margin": -21.33,
+      "roi": -0.3216,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3216,
       "max_buy_for_floor": 29.0,
       "checked_at": "2026-12-28T12:59:52+00:00",
       "evidence": {
@@ -5861,7 +5607,6 @@
         "vinted_likes": 757,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=9)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 12.0,
@@ -5894,9 +5639,7 @@
             "url": "https://www.vinted.be/items/11199331624-razer-kraken-kitty-v2-bt"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Razer Kraken Kitty",
-        "vinted_examples_text": "Bon état €12.0 (55 likes) | Bon état €40.0 (9 likes) | Très bon état €50.0 (2 likes) | Très bon état €35.0 (59 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -5932,13 +5675,13 @@
       "target_price": 57.5,
       "realistic_exit": 51.75,
       "net_margin": 9.2,
+      "roi": 0.2162,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.2162,
       "max_buy_for_floor": 35.75,
       "checked_at": "2026-12-28T12:59:53+00:00",
       "evidence": {
@@ -5948,7 +5691,6 @@
         "vinted_likes": 102,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=9)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 52.0,
@@ -5981,9 +5723,7 @@
             "url": "https://www.vinted.be/items/10401113328-lego-75643-one-peace-netflix-tony-tony-chopper"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 75643",
-        "vinted_examples_text": "Neuf sans étiquette €52.0 (7 likes) | Neuf avec étiquette €49.0 (50 likes) | Neuf avec étiquette €62.99 (1 likes) | Neuf avec étiquette €60.0 (1 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6019,13 +5759,13 @@
       "target_price": 36.0,
       "realistic_exit": 32.4,
       "net_margin": -8.59,
+      "roi": -0.2096,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.2096,
       "max_buy_for_floor": 12.41,
       "checked_at": "2026-12-28T12:59:56+00:00",
       "evidence": {
@@ -6035,7 +5775,6 @@
         "vinted_likes": 17,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=6)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 30.0,
@@ -6068,9 +5807,7 @@
             "url": "https://www.vinted.be/items/10238374593-tp-link-archer-ax12-router-dual-band-wi-fi-6-1500-mbp"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "TP-Link AX12",
-        "vinted_examples_text": "Neuf avec étiquette €30.0 (4 likes) | Neuf sans étiquette €40.0 (0 likes) | Neuf sans étiquette €30.0 (4 likes) | Neuf avec étiquette €45.0 (1 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6106,13 +5843,13 @@
       "target_price": 64.0,
       "realistic_exit": 57.6,
       "net_margin": -3.39,
+      "roi": -0.0556,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0556,
       "max_buy_for_floor": 41.6,
       "checked_at": "2026-12-28T12:59:57+00:00",
       "evidence": {
@@ -6122,7 +5859,6 @@
         "vinted_likes": 686,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=22)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 58.0,
@@ -6155,9 +5891,7 @@
             "url": "https://www.vinted.be/items/11190674461-31167-lego-creator-3en1-le-manoir-hante-neuf"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 31167",
-        "vinted_examples_text": "Très bon état €58.0 (24 likes) | Très bon état €65.0 (8 likes) | Très bon état €55.0 (73 likes) | Neuf avec étiquette €59.99 (21 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6193,13 +5927,13 @@
       "target_price": 102.5,
       "realistic_exit": 92.25,
       "net_margin": -6.73,
+      "roi": -0.068,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.068,
       "max_buy_for_floor": 76.25,
       "checked_at": "2026-12-28T12:59:58+00:00",
       "evidence": {
@@ -6209,7 +5943,6 @@
         "vinted_likes": 442,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=20)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 94.95,
@@ -6242,9 +5975,7 @@
             "url": "https://www.vinted.be/items/11318993528-lego-disney-winnie-lourson-43300"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 43300",
-        "vinted_examples_text": "Très bon état €94.95 (24 likes) | Neuf avec étiquette €100.0 (41 likes) | Très bon état €95.0 (31 likes) | Neuf avec étiquette €98.0 (64 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6280,13 +6011,13 @@
       "target_price": 38.0,
       "realistic_exit": 34.2,
       "net_margin": -6.7,
+      "roi": -0.1638,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1638,
       "max_buy_for_floor": 14.21,
       "checked_at": "2026-12-28T12:59:59+00:00",
       "evidence": {
@@ -6296,7 +6027,6 @@
         "vinted_likes": 195,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=15)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 50.0,
@@ -6329,9 +6059,7 @@
             "url": "https://www.vinted.be/items/11306477143-oral-b-io-series-2"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Oral-B iO Series 2",
-        "vinted_examples_text": "Neuf avec étiquette €50.0 (0 likes) | Neuf sans étiquette €12.0 (3 likes) | Très bon état €33.0 (18 likes) | Neuf avec étiquette €40.0 (11 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6367,13 +6095,13 @@
       "target_price": 40.0,
       "realistic_exit": 36.0,
       "net_margin": -4.9,
+      "roi": -0.1198,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1198,
       "max_buy_for_floor": 16.01,
       "checked_at": "2026-12-28T13:00:00+00:00",
       "evidence": {
@@ -6383,7 +6111,6 @@
         "vinted_likes": 172,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=10)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 50.0,
@@ -6416,9 +6143,7 @@
             "url": "https://www.vinted.be/items/11338425058-oral-b-io-series-2-nuovo-non-funzionante-per-pezzi-di-ricambio"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Oral-B iO 2",
-        "vinted_examples_text": "Neuf avec étiquette €50.0 (0 likes) | Très bon état €34.9 (9 likes) | Neuf avec étiquette €59.0 (4 likes) | Très bon état €33.0 (18 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6454,13 +6179,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:00:03+00:00",
       "evidence": {
@@ -6468,10 +6193,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN 5360 bodygroomer"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -6507,13 +6229,13 @@
       "target_price": 45.0,
       "realistic_exit": 40.5,
       "net_margin": -0.5,
+      "roi": -0.0122,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0122,
       "max_buy_for_floor": 20.51,
       "checked_at": "2026-12-28T13:00:07+00:00",
       "evidence": {
@@ -6523,7 +6245,6 @@
         "vinted_likes": 38,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=4)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 40.0,
@@ -6550,9 +6271,7 @@
             "url": "https://www.vinted.be/items/11259070462-brosse-a-dents-electrique-oral-b-io-kids-stitch-neuve"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Oral-B iO Kids",
-        "vinted_examples_text": "Neuf avec étiquette €40.0 (6 likes) | Neuf avec étiquette €40.0 (17 likes) | Neuf sans étiquette €60.0 (4 likes) | Neuf avec étiquette €50.0 (11 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6588,13 +6307,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:00:22+00:00",
       "evidence": {
@@ -6602,10 +6321,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "medicube kojiczuur-kurkuma verhelderend"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -6641,13 +6357,13 @@
       "target_price": 34.99,
       "realistic_exit": 31.49,
       "net_margin": -3.1,
+      "roi": -0.0896,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0896,
       "max_buy_for_floor": 11.5,
       "checked_at": "2026-12-28T13:00:23+00:00",
       "evidence": {
@@ -6657,7 +6373,6 @@
         "vinted_likes": 283,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=7)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 15.0,
@@ -6690,9 +6405,7 @@
             "url": "https://www.vinted.be/items/10892601405-lego-duplo-10914"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 10914",
-        "vinted_examples_text": "Bon état €15.0 (3 likes) | Neuf avec étiquette €34.99 (53 likes) | Très bon état €16.0 (6 likes) | Neuf sans étiquette €17.4 (3 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6728,13 +6441,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:00:35+00:00",
       "evidence": {
@@ -6742,10 +6455,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "COSORI dubbele mand"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -6781,13 +6491,13 @@
       "target_price": 45.0,
       "realistic_exit": 40.5,
       "net_margin": -45.49,
+      "roi": -0.529,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.529,
       "max_buy_for_floor": 20.51,
       "checked_at": "2026-12-28T13:00:36+00:00",
       "evidence": {
@@ -6797,7 +6507,6 @@
         "vinted_likes": 436,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=29)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 65.0,
@@ -6830,9 +6539,7 @@
             "url": "https://www.vinted.be/items/11306135098-philips-hue-6x-gu10-color-400lm"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Philips Hue GU10",
-        "vinted_examples_text": "Neuf avec étiquette €65.0 (1 likes) | Neuf avec étiquette €45.0 (0 likes) | Neuf avec étiquette €50.0 (28 likes) | Neuf avec étiquette €90.0 (11 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6868,13 +6575,13 @@
       "target_price": 18.5,
       "realistic_exit": 16.65,
       "net_margin": -16.33,
+      "roi": -0.4951,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.4951,
       "max_buy_for_floor": -3.34,
       "checked_at": "2026-12-28T13:00:39+00:00",
       "evidence": {
@@ -6884,7 +6591,6 @@
         "vinted_likes": 151,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=32)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 19.99,
@@ -6917,9 +6623,7 @@
             "url": "https://www.vinted.be/items/11018996130-lost-soul-aside-ps5-selado"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "PlayStation Lost Soul",
-        "vinted_examples_text": "Très bon état €19.99 (7 likes) | Très bon état €13.0 (4 likes) | Neuf avec étiquette €15.0 (7 likes) | Neuf avec étiquette €20.0 (1 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -6955,13 +6659,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:00:40+00:00",
       "evidence": {
@@ -6969,10 +6673,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN HF5075IBK"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -7008,13 +6709,13 @@
       "target_price": 29.73,
       "realistic_exit": 26.75,
       "net_margin": -44.24,
+      "roi": -0.6232,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.6232,
       "max_buy_for_floor": 6.76,
       "checked_at": "2026-12-28T13:00:42+00:00",
       "evidence": {
@@ -7024,7 +6725,6 @@
         "vinted_likes": 0,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=9)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 139.9,
@@ -7057,9 +6757,7 @@
             "url": "https://www.vinted.be/items/9558040597-bosch-home-and-garden-gluey-cupcake-pink-penna-incollatrice-a-caldo"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Bosch Home Garden",
-        "vinted_examples_text": "Neuf avec étiquette €139.9 (10 likes) | Neuf avec étiquette €50.0 (13 likes) | Neuf avec étiquette €6.0 (0 likes) | Neuf sans étiquette €30.0 (4 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -7095,13 +6793,13 @@
       "target_price": 100.0,
       "realistic_exit": 90.0,
       "net_margin": -20.0,
+      "roi": -0.1818,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1818,
       "max_buy_for_floor": 74.0,
       "checked_at": "2026-12-28T13:00:43+00:00",
       "evidence": {
@@ -7111,7 +6809,6 @@
         "vinted_likes": 99,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=6)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 75.0,
@@ -7144,9 +6841,7 @@
             "url": "https://www.vinted.be/items/10798611983-cuffie-bluetooth-sony-ult-wear-wh-ult900n-bianco-con-custodia"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Sony ULT900N",
-        "vinted_examples_text": "Neuf sans étiquette €75.0 (54 likes) | Très bon état €97.0 (1 likes) | Très bon état €89.0 (3 likes) | Très bon état €75.0 (12 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -7187,13 +6882,13 @@
       "target_price": 40.5,
       "realistic_exit": 36.45,
       "net_margin": -10.55,
+      "roi": -0.2245,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.2245,
       "max_buy_for_floor": 16.46,
       "checked_at": "2026-12-28T13:00:44+00:00",
       "evidence": {
@@ -7203,7 +6898,6 @@
         "vinted_likes": 237,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=12)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 25.0,
@@ -7236,9 +6930,7 @@
             "url": "https://www.vinted.be/items/10346047675-mouse-verticale-logitech-lift"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Logitech Lift verticale",
-        "vinted_examples_text": "Très bon état €25.0 (17 likes) | Neuf avec étiquette €32.0 (10 likes) | Très bon état €62.0 (9 likes) | Neuf avec étiquette €55.0 (10 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -7274,13 +6966,13 @@
       "target_price": 92.47,
       "realistic_exit": 83.23,
       "net_margin": -1.76,
+      "roi": -0.0207,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0207,
       "max_buy_for_floor": 67.23,
       "checked_at": "2026-12-28T13:00:45+00:00",
       "evidence": {
@@ -7290,7 +6982,6 @@
         "vinted_likes": 1013,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=36)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 80.0,
@@ -7323,9 +7014,7 @@
             "url": "https://www.vinted.be/items/11311332787-lego-ideas-et-lextra-terrestre-ref-21370"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 21370",
-        "vinted_examples_text": "Très bon état €80.0 (32 likes) | Très bon état €15.0 (7 likes) | Neuf avec étiquette €90.0 (5 likes) | Neuf sans étiquette €85.0 (18 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -7361,13 +7050,13 @@
       "target_price": 7.0,
       "realistic_exit": 6.3,
       "net_margin": -8.29,
+      "roi": -0.5682,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.5682,
       "max_buy_for_floor": -13.69,
       "checked_at": "2026-12-28T13:00:48+00:00",
       "evidence": {
@@ -7377,7 +7066,6 @@
         "vinted_likes": 229,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=49)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 5.0,
@@ -7410,9 +7098,7 @@
             "url": "https://www.vinted.be/items/11307796679-loreal-paris-mascara-panorama-bordeaux-cashmere-99-ml"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "L'Oréal Paris Volume Million",
-        "vinted_examples_text": "Neuf avec étiquette €5.0 (12 likes) | Neuf avec étiquette €8.0 (0 likes) | Neuf avec étiquette €5.0 (3 likes) | Neuf avec étiquette €8.0 (8 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -7448,13 +7134,13 @@
       "target_price": 30.0,
       "realistic_exit": 27.0,
       "net_margin": -18.11,
+      "roi": -0.4015,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.4015,
       "max_buy_for_floor": 7.01,
       "checked_at": "2026-12-28T13:00:49+00:00",
       "evidence": {
@@ -7464,7 +7150,6 @@
         "vinted_likes": 55,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=7)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 20.0,
@@ -7497,9 +7182,7 @@
             "url": "https://www.vinted.be/items/10866936788-souris-razer-deathadder-v3"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Razer DeathAdder V3",
-        "vinted_examples_text": "Très bon état €20.0 (3 likes) | Neuf sans étiquette €10.0 (18 likes) | Neuf avec étiquette €40.0 (3 likes) | Neuf avec étiquette €30.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -7535,13 +7218,13 @@
       "target_price": 13.93,
       "realistic_exit": 12.53,
       "net_margin": -28.46,
+      "roi": -0.6943,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.6943,
       "max_buy_for_floor": -7.46,
       "checked_at": "2026-12-28T13:00:55+00:00",
       "evidence": {
@@ -7551,7 +7234,6 @@
         "vinted_likes": 38,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=8)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 29.99,
@@ -7584,9 +7266,7 @@
             "url": "https://www.vinted.be/items/11322646044-jeu-ps3-dragon-ball-z-budokai-hd-collection-385261290456"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Bandai Namco Playstation",
-        "vinted_examples_text": "Bon état €29.99 (9 likes) | Neuf avec étiquette €18.9 (3 likes) | Bon état €10.7 (8 likes) | Neuf avec étiquette €25.0 (7 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -7622,13 +7302,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:01:09+00:00",
       "evidence": {
@@ -7636,10 +7316,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 8,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Oral-B Vitality Kids"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -7675,13 +7352,13 @@
       "target_price": 15.0,
       "realistic_exit": 13.5,
       "net_margin": -22.86,
+      "roi": -0.6287,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.6287,
       "max_buy_for_floor": -6.49,
       "checked_at": "2026-12-28T13:01:09+00:00",
       "evidence": {
@@ -7691,7 +7368,6 @@
         "vinted_likes": 7,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=14)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 10.0,
@@ -7724,9 +7400,7 @@
             "url": "https://www.vinted.be/items/11125971830-logitech-h650e-headset"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Logitech H650e",
-        "vinted_examples_text": "Neuf sans étiquette €10.0 (1 likes) | Bon état €25.0 (0 likes) | Très bon état €15.0 (0 likes) | Neuf avec étiquette €15.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -7762,13 +7436,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:01:14+00:00",
       "evidence": {
@@ -7776,10 +7450,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "KENWOOD KAH65"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -7815,13 +7486,13 @@
       "target_price": 35.0,
       "realistic_exit": 31.5,
       "net_margin": -39.52,
+      "roi": -0.5565,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.5565,
       "max_buy_for_floor": 11.51,
       "checked_at": "2026-12-28T13:01:15+00:00",
       "evidence": {
@@ -7831,7 +7502,6 @@
         "vinted_likes": 15,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=5)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 56.0,
@@ -7864,9 +7534,7 @@
             "url": "https://www.vinted.be/items/11320045095-cafetera-philips-lor-barista-sublime-negra-lm901260"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Philips LM9012",
-        "vinted_examples_text": "Neuf sans étiquette €56.0 (0 likes) | Très bon état €35.0 (2 likes) | Neuf avec étiquette €65.0 (4 likes) | Très bon état €65.0 (9 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -7902,13 +7570,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:01:18+00:00",
       "evidence": {
@@ -7916,10 +7584,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Philips HR2500"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -7955,13 +7620,13 @@
       "target_price": 70.0,
       "realistic_exit": 63.0,
       "net_margin": -10.99,
+      "roi": -0.1485,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1485,
       "max_buy_for_floor": 47.0,
       "checked_at": "2026-12-28T13:01:19+00:00",
       "evidence": {
@@ -7971,7 +7636,6 @@
         "vinted_likes": 177,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 49.0,
@@ -8004,9 +7668,7 @@
             "url": "https://www.vinted.be/items/11214566048-razer-barracuda-x-wireless-headset-gaming"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Razer Barracuda headset",
-        "vinted_examples_text": "Très bon état €49.0 (3 likes) | Très bon état €40.0 (59 likes) | Très bon état €50.0 (1 likes) | Très bon état €32.0 (6 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -8042,13 +7704,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:01:27+00:00",
       "evidence": {
@@ -8056,10 +7718,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN KF3120BK"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -8095,13 +7754,13 @@
       "target_price": 55.0,
       "realistic_exit": 49.5,
       "net_margin": -31.29,
+      "roi": -0.3873,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3873,
       "max_buy_for_floor": 33.5,
       "checked_at": "2026-12-28T13:01:28+00:00",
       "evidence": {
@@ -8111,7 +7770,6 @@
         "vinted_likes": 10,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 70.0,
@@ -8132,9 +7790,7 @@
             "url": "https://www.vinted.be/items/10448404786-centrale-vapeur-philips-psg3000"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Philips PSG3000",
-        "vinted_examples_text": "Neuf sans étiquette €70.0 (0 likes) | Très bon état €60.0 (7 likes) | Neuf sans étiquette €50.0 (3 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -8170,13 +7826,13 @@
       "target_price": 18.75,
       "realistic_exit": 16.88,
       "net_margin": -36.45,
+      "roi": -0.6835,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.6835,
       "max_buy_for_floor": -3.11,
       "checked_at": "2026-12-28T13:01:36+00:00",
       "evidence": {
@@ -8186,7 +7842,6 @@
         "vinted_likes": 6,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=5)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 10.0,
@@ -8219,9 +7874,7 @@
             "url": "https://www.vinted.be/items/6705458488-corsair-rs120-max-ventola-pc-fan"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "CORSAIR RS120",
-        "vinted_examples_text": "Neuf avec étiquette €10.0 (3 likes) | Neuf sans étiquette €20.0 (0 likes) | Neuf avec étiquette €15.0 (1 likes) | Neuf avec étiquette €65.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -8257,13 +7910,13 @@
       "target_price": 38.99,
       "realistic_exit": 35.09,
       "net_margin": 4.11,
+      "roi": 0.1327,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.1327,
       "max_buy_for_floor": 15.1,
       "checked_at": "2026-12-28T13:01:37+00:00",
       "evidence": {
@@ -8273,7 +7926,6 @@
         "vinted_likes": 516,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=38)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 35.0,
@@ -8306,9 +7958,7 @@
             "url": "https://www.vinted.be/items/11334588104-lego-star-wars-75439-buste-de-dark-vador"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 75439",
-        "vinted_examples_text": "Neuf sans étiquette €35.0 (44 likes) | Neuf sans étiquette €35.0 (53 likes) | Neuf avec étiquette €35.0 (20 likes) | Neuf avec étiquette €38.0 (24 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -8344,13 +7994,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:01:39+00:00",
       "evidence": {
@@ -8358,10 +8008,7 @@
         "vinted_new": 1,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Sony LinkBuds Clip"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -8402,13 +8049,13 @@
       "target_price": 120.0,
       "realistic_exit": 108.0,
       "net_margin": -2.88,
+      "roi": -0.026,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.026,
       "max_buy_for_floor": 92.0,
       "checked_at": "2026-12-28T13:01:40+00:00",
       "evidence": {
@@ -8418,7 +8065,6 @@
         "vinted_likes": 487,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=25)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 120.0,
@@ -8451,9 +8097,7 @@
             "url": "https://www.vinted.be/items/10416107247-lego-architecture-21062-trevifontein-rome-100-compleet"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 21062",
-        "vinted_examples_text": "Neuf avec étiquette €120.0 (33 likes) | Neuf avec étiquette €125.0 (22 likes) | Très bon état €10.0 (5 likes) | Très bon état €135.0 (39 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -8489,13 +8133,13 @@
       "target_price": 70.0,
       "realistic_exit": 63.0,
       "net_margin": -4.98,
+      "roi": -0.0733,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0733,
       "max_buy_for_floor": 47.0,
       "checked_at": "2026-12-28T13:01:41+00:00",
       "evidence": {
@@ -8505,7 +8149,6 @@
         "vinted_likes": 378,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=38)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 65.0,
@@ -8538,9 +8181,7 @@
             "url": "https://www.vinted.be/items/11233496921-lego-pokemon-72160-arkani"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "lego 72160",
-        "vinted_examples_text": "Neuf sans étiquette €65.0 (52 likes) | Très bon état €59.99 (15 likes) | Neuf avec étiquette €68.0 (25 likes) | Neuf avec étiquette €85.0 (3 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -8576,13 +8217,13 @@
       "target_price": 64.5,
       "realistic_exit": 58.05,
       "net_margin": -5.94,
+      "roi": -0.0928,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0928,
       "max_buy_for_floor": 42.05,
       "checked_at": "2026-12-28T13:01:43+00:00",
       "evidence": {
@@ -8592,7 +8233,6 @@
         "vinted_likes": 0,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 60.0,
@@ -8619,9 +8259,7 @@
             "url": "https://www.vinted.be/items/7193962054-philips-serie-1000-monitor-pc-fhd"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Philips 1000 monitor",
-        "vinted_examples_text": "Neuf sans étiquette €60.0 (1 likes) | Neuf avec étiquette €69.0 (5 likes) | Très bon état €85.0 (5 likes) | Neuf avec étiquette €70.0 (4 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -8657,13 +8295,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:01:46+00:00",
       "evidence": {
@@ -8671,10 +8309,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Sony INZONE Buds"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -8715,13 +8350,13 @@
       "target_price": 17.45,
       "realistic_exit": 15.71,
       "net_margin": -17.27,
+      "roi": -0.5237,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.5237,
       "max_buy_for_floor": -4.28,
       "checked_at": "2026-12-28T13:01:47+00:00",
       "evidence": {
@@ -8731,7 +8366,6 @@
         "vinted_likes": 277,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=24)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 100.0,
@@ -8764,9 +8398,7 @@
             "url": "https://www.vinted.be/items/9616259836-porta-chaves-tekken-8"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Bandai Namco Tekken PS5",
-        "vinted_examples_text": "Neuf avec étiquette €100.0 (8 likes) | Très bon état €25.0 (17 likes) | Neuf sans étiquette €7.0 (0 likes) | Neuf avec étiquette €25.0 (4 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -8802,13 +8434,13 @@
       "target_price": 51.25,
       "realistic_exit": 46.12,
       "net_margin": -53.06,
+      "roi": -0.535,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.535,
       "max_buy_for_floor": 30.12,
       "checked_at": "2026-12-28T13:01:48+00:00",
       "evidence": {
@@ -8818,7 +8450,6 @@
         "vinted_likes": 226,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=11)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 120.0,
@@ -8851,9 +8482,7 @@
             "url": "https://www.vinted.be/items/11036820664-karcher-hogedrukreiniger-met-slang-en-spuitpistool"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Kärcher hogedrukreiniger",
-        "vinted_examples_text": "Neuf sans étiquette €120.0 (5 likes) | Très bon état €60.0 (21 likes) | Très bon état €70.0 (11 likes) | Neuf avec étiquette €20.0 (13 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -8889,13 +8518,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:02:02+00:00",
       "evidence": {
@@ -8903,10 +8532,7 @@
         "vinted_new": 1,
         "vinted_exact_model": 1,
         "vinted_likes": 5,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Philips HR3745"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -8942,13 +8568,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:02:11+00:00",
       "evidence": {
@@ -8956,10 +8582,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Ninja AF180EU"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -8995,13 +8618,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:02:13+00:00",
       "evidence": {
@@ -9009,10 +8632,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 8,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Razer Barracuda 2022"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -9048,13 +8668,13 @@
       "target_price": 19.75,
       "realistic_exit": 17.78,
       "net_margin": -11.0,
+      "roi": -0.3822,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3822,
       "max_buy_for_floor": -2.21,
       "checked_at": "2026-12-28T13:02:16+00:00",
       "evidence": {
@@ -9064,7 +8684,6 @@
         "vinted_likes": 0,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=5)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 33.0,
@@ -9097,9 +8716,7 @@
             "url": "https://www.vinted.be/items/8637642903-lot-5-loreal-professionnel-serie-expert-silver-100ml-neuf-soin-anti-jaune"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "L'Oréal Professionnel Expert Silver",
-        "vinted_examples_text": "Neuf avec étiquette €33.0 (20 likes) | Neuf avec étiquette €19.0 (7 likes) | Neuf avec étiquette €8.0 (7 likes) | Neuf avec étiquette €20.0 (2 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -9135,13 +8752,13 @@
       "target_price": 29.5,
       "realistic_exit": 26.55,
       "net_margin": -68.5,
+      "roi": -0.7207,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.7207,
       "max_buy_for_floor": 6.56,
       "checked_at": "2026-12-28T13:02:30+00:00",
       "evidence": {
@@ -9151,7 +8768,6 @@
         "vinted_likes": 0,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=4)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 50.0,
@@ -9184,9 +8800,7 @@
             "url": "https://www.vinted.be/items/11329016066-router-dual-band-archer-c7-de-tp-link"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "TP-Link Archer Gigabit",
-        "vinted_examples_text": "Neuf avec étiquette €50.0 (1 likes) | Bon état €9.99 (0 likes) | Très bon état €15.0 (1 likes) | Neuf sans étiquette €18.0 (1 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -9222,13 +8836,13 @@
       "target_price": 52.5,
       "realistic_exit": 47.25,
       "net_margin": -49.68,
+      "roi": -0.5125,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.5125,
       "max_buy_for_floor": 31.25,
       "checked_at": "2026-12-28T13:02:31+00:00",
       "evidence": {
@@ -9238,7 +8852,6 @@
         "vinted_likes": 40,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=10)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 40.0,
@@ -9271,9 +8884,7 @@
             "url": "https://www.vinted.be/items/9839232647-nespresso-citiz-cafetera-delonghi-en167b"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Nespresso EN167",
-        "vinted_examples_text": "Très bon état €40.0 (14 likes) | Très bon état €82.0 (11 likes) | Très bon état €11.0 (2 likes) | Bon état €50.0 (2 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -9309,13 +8920,13 @@
       "target_price": 14.0,
       "realistic_exit": 12.6,
       "net_margin": -7.38,
+      "roi": -0.3694,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3694,
       "max_buy_for_floor": -7.39,
       "checked_at": "2026-12-28T13:02:35+00:00",
       "evidence": {
@@ -9325,7 +8936,6 @@
         "vinted_likes": 406,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=49)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 17.99,
@@ -9358,9 +8968,7 @@
             "url": "https://www.vinted.be/items/11271364642-deep-vita-c-capsule-cream-vitamin-c-niacinamide-original"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "medicube Deep Vita",
-        "vinted_examples_text": "Neuf avec étiquette €17.99 (7 likes) | Neuf avec étiquette €15.0 (40 likes) | Neuf avec étiquette €13.0 (4 likes) | Neuf avec étiquette €10.0 (9 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -9396,13 +9004,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:02:36+00:00",
       "evidence": {
@@ -9410,10 +9018,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "nutribullet Select 1000"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -9449,13 +9054,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:02:45+00:00",
       "evidence": {
@@ -9463,10 +9068,7 @@
         "vinted_new": 2,
         "vinted_exact_model": 2,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "CORSAIR RX140"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -9502,13 +9104,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:03:06+00:00",
       "evidence": {
@@ -9516,10 +9118,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Epson Authenticatie-apparaat Tafel"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -9555,13 +9154,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:03:24+00:00",
       "evidence": {
@@ -9569,10 +9168,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "CORSAIR CL-9011126"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -9608,13 +9204,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:03:28+00:00",
       "evidence": {
@@ -9622,10 +9218,7 @@
         "vinted_new": 1,
         "vinted_exact_model": 1,
         "vinted_likes": 26,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Lenovo Services LE302"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -9661,13 +9254,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:03:44+00:00",
       "evidence": {
@@ -9675,10 +9268,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN BT5520"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -9714,13 +9304,13 @@
       "target_price": 56.5,
       "realistic_exit": 50.85,
       "net_margin": -0.14,
+      "roi": -0.0027,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.0027,
       "max_buy_for_floor": 34.85,
       "checked_at": "2026-12-28T13:03:52+00:00",
       "evidence": {
@@ -9730,7 +9320,6 @@
         "vinted_likes": 2,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=4)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 58.0,
@@ -9757,9 +9346,7 @@
             "url": "https://www.vinted.be/items/7395086137-router-asus-rt-ax1800u-ax1800-dual-band-wifi-6-mesh-gigabit"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "ASUS AiMesh Gigabit",
-        "vinted_examples_text": "Neuf avec étiquette €58.0 (1 likes) | Neuf avec étiquette €80.0 (0 likes) | Neuf sans étiquette €55.0 (0 likes) | Neuf sans étiquette €50.0 (1 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -9795,13 +9382,13 @@
       "target_price": 9.75,
       "realistic_exit": 8.78,
       "net_margin": -10.24,
+      "roi": -0.5384,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.5384,
       "max_buy_for_floor": -11.21,
       "checked_at": "2026-12-28T13:03:53+00:00",
       "evidence": {
@@ -9811,7 +9398,6 @@
         "vinted_likes": 37,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=7)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 15.0,
@@ -9844,9 +9430,7 @@
             "url": "https://www.vinted.be/items/11324616128-loreal-paris-revitalift-filler-nachtcreme-anti-aging"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "L'Oréal Paris Revitalift Filler",
-        "vinted_examples_text": "Neuf avec étiquette €15.0 (17 likes) | Neuf avec étiquette €15.0 (1 likes) | Neuf avec étiquette €9.0 (4 likes) | Neuf avec étiquette €20.0 (7 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -9882,13 +9466,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:03:54+00:00",
       "evidence": {
@@ -9896,10 +9480,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Instant Pot Vortex ClearCook"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -9935,13 +9516,13 @@
       "target_price": 23.75,
       "realistic_exit": 21.38,
       "net_margin": -19.03,
+      "roi": -0.4709,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.4709,
       "max_buy_for_floor": 1.39,
       "checked_at": "2026-12-28T13:03:55+00:00",
       "evidence": {
@@ -9951,7 +9532,6 @@
         "vinted_likes": 146,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=13)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 15.0,
@@ -9984,9 +9564,7 @@
             "url": "https://www.vinted.be/items/10417487792-hyperx-cloud-stinger-heaphones"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "HyperX Cloud Stinger",
-        "vinted_examples_text": "Très bon état €15.0 (7 likes) | Neuf sans étiquette €20.0 (4 likes) | Très bon état €12.5 (1 likes) | Neuf avec étiquette €25.0 (7 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -10022,13 +9600,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:03:56+00:00",
       "evidence": {
@@ -10036,10 +9614,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Razer Cobra muis"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10075,13 +9650,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:04:10+00:00",
       "evidence": {
@@ -10089,10 +9664,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN XT3100"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10128,13 +9700,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:04:27+00:00",
       "evidence": {
@@ -10142,10 +9714,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "TP-Link UE330"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10181,13 +9750,13 @@
       "target_price": 14.0,
       "realistic_exit": 12.6,
       "net_margin": -10.78,
+      "roi": -0.4611,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.4611,
       "max_buy_for_floor": -7.39,
       "checked_at": "2026-12-28T13:04:28+00:00",
       "evidence": {
@@ -10197,7 +9766,6 @@
         "vinted_likes": 406,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=49)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 17.99,
@@ -10230,9 +9798,7 @@
             "url": "https://www.vinted.be/items/11271364642-deep-vita-c-capsule-cream-vitamin-c-niacinamide-original"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "medicube Deep Vita",
-        "vinted_examples_text": "Neuf avec étiquette €17.99 (7 likes) | Neuf avec étiquette €15.0 (40 likes) | Neuf avec étiquette €13.0 (4 likes) | Neuf avec étiquette €10.0 (9 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -10268,13 +9834,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:04:48+00:00",
       "evidence": {
@@ -10282,10 +9848,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BISSELL 4166 PowerClean-batterij"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10321,13 +9884,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:04:57+00:00",
       "evidence": {
@@ -10335,10 +9898,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Bosch UniversalOrbit excenterschuurmachine"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10374,13 +9934,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:05:07+00:00",
       "evidence": {
@@ -10388,10 +9948,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "medicube Zero Schuimende"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10427,13 +9984,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:05:19+00:00",
       "evidence": {
@@ -10441,10 +9998,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "TP-Link Deco E4"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10480,13 +10034,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:05:39+00:00",
       "evidence": {
@@ -10494,10 +10048,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "CORSAIR CL-9011127"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10533,13 +10084,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:05:56+00:00",
       "evidence": {
@@ -10547,10 +10098,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "CORSAIR CL-9011128"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10586,13 +10134,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:05:57+00:00",
       "evidence": {
@@ -10600,10 +10148,7 @@
         "vinted_new": 0,
         "vinted_exact_model": 0,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "BRAUN KF7020BK"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10639,13 +10184,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:05:58+00:00",
       "evidence": {
@@ -10653,10 +10198,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Xiaomi hotpotpan EU"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -10692,13 +10234,13 @@
       "target_price": 13.0,
       "realistic_exit": 11.7,
       "net_margin": -10.28,
+      "roi": -0.4677,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.4677,
       "max_buy_for_floor": -8.29,
       "checked_at": "2026-12-28T13:06:01+00:00",
       "evidence": {
@@ -10708,7 +10250,6 @@
         "vinted_likes": 582,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=46)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 16.0,
@@ -10741,9 +10282,7 @@
             "url": "https://www.vinted.be/items/11331269798-medicube-pad-zero-pore"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "medicube Zero Pore",
-        "vinted_examples_text": "Neuf avec étiquette €16.0 (16 likes) | Neuf avec étiquette €11.0 (4 likes) | Neuf avec étiquette €12.0 (31 likes) | Neuf avec étiquette €18.0 (6 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -10779,13 +10318,13 @@
       "target_price": 16.0,
       "realistic_exit": 14.4,
       "net_margin": -10.58,
+      "roi": -0.4235,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.4235,
       "max_buy_for_floor": -5.59,
       "checked_at": "2026-12-28T13:06:15+00:00",
       "evidence": {
@@ -10795,7 +10334,6 @@
         "vinted_likes": 0,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 18.0,
@@ -10816,9 +10354,7 @@
             "url": "https://www.vinted.be/items/5670520015-xiaomi-electric-razorshaver"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Xiaomi electric shaver",
-        "vinted_examples_text": "Neuf sans étiquette €18.0 (0 likes) | Neuf avec étiquette €35.0 (0 likes) | Bon état €14.0 (1 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -10854,13 +10390,13 @@
       "target_price": 55.75,
       "realistic_exit": 50.18,
       "net_margin": 6.19,
+      "roi": 0.1407,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.1407,
       "max_buy_for_floor": 34.18,
       "checked_at": "2026-12-28T13:06:17+00:00",
       "evidence": {
@@ -10870,7 +10406,6 @@
         "vinted_likes": 71,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=5)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 35.0,
@@ -10903,9 +10438,7 @@
             "url": "https://www.vinted.be/items/11228567686-router-wi-fi-6-tp-link-archer-ax58-ax3000-dual-band-gigabit-nuovo-sigillato"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "TP-Link AX58",
-        "vinted_examples_text": "Très bon état €35.0 (24 likes) | Neuf avec étiquette €56.0 (2 likes) | Neuf sans étiquette €35.0 (23 likes) | Neuf sans étiquette €59.9 (3 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -10956,13 +10489,13 @@
       "target_price": 60.0,
       "realistic_exit": 54.0,
       "net_margin": -46.0,
+      "roi": -0.46,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.46,
       "max_buy_for_floor": 38.0,
       "checked_at": "2026-12-28T13:06:18+00:00",
       "evidence": {
@@ -10972,7 +10505,6 @@
         "vinted_likes": 118,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=14)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 50.0,
@@ -11005,9 +10537,7 @@
             "url": "https://www.vinted.be/items/9302195504-sony-ult-field-3-portable-speaker-srs-ult30b-brand-new-factory-sealed"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Sony ULT FIELD",
-        "vinted_examples_text": "Très bon état €50.0 (5 likes) | Bon état €60.0 (2 likes) | Très bon état €50.0 (4 likes) | Neuf avec étiquette €50.0 (6 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -11048,13 +10578,13 @@
       "target_price": 15.0,
       "realistic_exit": 13.5,
       "net_margin": -2.28,
+      "roi": -0.1445,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.1445,
       "max_buy_for_floor": -6.49,
       "checked_at": "2026-12-28T13:06:22+00:00",
       "evidence": {
@@ -11064,7 +10594,6 @@
         "vinted_likes": 35,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 15.0,
@@ -11085,9 +10614,7 @@
             "url": "https://www.vinted.be/items/10181545210-loreal-pro-longer-conditioner"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "L'Oréal Professionnel Longer Conditioner",
-        "vinted_examples_text": "Neuf avec étiquette €15.0 (5 likes) | Neuf avec étiquette €15.0 (10 likes) | Neuf avec étiquette €17.0 (20 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -11123,13 +10650,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:06:27+00:00",
       "evidence": {
@@ -11137,10 +10664,7 @@
         "vinted_new": 1,
         "vinted_exact_model": null,
         "vinted_likes": 5,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "The Ordinary Niacinamide Zink"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -11176,13 +10700,13 @@
       "target_price": 12.12,
       "realistic_exit": 10.91,
       "net_margin": -7.33,
+      "roi": -0.4019,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.4019,
       "max_buy_for_floor": -9.08,
       "checked_at": "2026-12-28T13:06:31+00:00",
       "evidence": {
@@ -11192,7 +10716,6 @@
         "vinted_likes": 86,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=11)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 12.0,
@@ -11225,9 +10748,7 @@
             "url": "https://www.vinted.be/items/10821511725-medicube-collagen-glow-booster-serum-neuf"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "medicube Collageen Glow",
-        "vinted_examples_text": "Neuf avec étiquette €12.0 (1 likes) | Neuf avec étiquette €10.0 (7 likes) | Neuf avec étiquette €11.0 (5 likes) | Neuf avec étiquette €10.0 (16 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -11263,13 +10784,13 @@
       "target_price": 32.5,
       "realistic_exit": 29.25,
       "net_margin": -18.74,
+      "roi": -0.3905,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": -0.3905,
       "max_buy_for_floor": 9.26,
       "checked_at": "2026-12-28T13:06:32+00:00",
       "evidence": {
@@ -11279,7 +10800,6 @@
         "vinted_likes": 10,
         "sold_credible": 0,
         "basis": "Vinted mixed-condition comps (n=3)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 40.0,
@@ -11300,9 +10820,7 @@
             "url": "https://www.vinted.be/items/11342454070-surface-microsoft-arc-mouse"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "Microsoft Surface",
-        "vinted_examples_text": "Très bon état €40.0 (0 likes) | Très bon état €30.0 (10 likes) | Très bon état €35.0 (0 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -11343,13 +10861,13 @@
       "target_price": 56.0,
       "realistic_exit": 50.4,
       "net_margin": 0.41,
+      "roi": 0.0082,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": 0.0082,
       "max_buy_for_floor": 34.4,
       "checked_at": "2026-12-28T13:06:33+00:00",
       "evidence": {
@@ -11359,7 +10877,6 @@
         "vinted_likes": 285,
         "sold_credible": 0,
         "basis": "Vinted new comps (n=15)",
-        "market_errors": [],
         "vinted_examples": [
           {
             "price": 40.0,
@@ -11392,9 +10909,7 @@
             "url": "https://www.vinted.be/items/11281379093-jbl-endurance-pace"
           }
         ],
-        "sold_examples": [],
-        "vinted_query": "JBL Endurance Pace",
-        "vinted_examples_text": "Neuf sans étiquette €40.0 (4 likes) | Très bon état €50.0 (11 likes) | Neuf avec étiquette €50.0 (4 likes) | Neuf avec étiquette €50.0 (19 likes)"
+        "sold_examples": []
       },
       "price_history": [
         {
@@ -11430,13 +10945,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:06:34+00:00",
       "evidence": {
@@ -11444,10 +10959,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Razer Tartarus gamingtoetsenblok"
+        "sold_credible": 0
       },
       "price_history": [
         {
@@ -11483,13 +10995,13 @@
       "target_price": null,
       "realistic_exit": null,
       "net_margin": null,
+      "roi": null,
       "expected_target_price": null,
       "expected_exit": null,
       "expected_net_margin": null,
       "optimistic_target_price": null,
       "optimistic_exit": null,
       "optimistic_net_margin": null,
-      "roi": null,
       "max_buy_for_floor": null,
       "checked_at": "2026-12-28T13:06:46+00:00",
       "evidence": {
@@ -11497,10 +11009,7 @@
         "vinted_new": 0,
         "vinted_exact_model": null,
         "vinted_likes": 0,
-        "sold_credible": 0,
-        "basis": "",
-        "market_errors": [],
-        "vinted_query": "Xiaomi borstelloze boormachine"
+        "sold_credible": 0
       },
       "price_history": [
         {
